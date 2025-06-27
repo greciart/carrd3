@@ -4,11 +4,11 @@ export const menu = [
         label: 'Home',
     },
     {
-        href: '/projects',
-        label: 'Projects',
+        href: '/proyects',
+        label: 'proyects',
     },
     {
         href: '/blog',
-        label: 'Blog',
+        label: 'blog',
     },
 ]

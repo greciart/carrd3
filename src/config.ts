@@ -1,48 +1,48 @@
 export const SITE = {
-    website: "https://simple-portfolio.vicbox.dev", // replace this with your deployed domain
-    title: "Simple Portfolio",
-    description: "A simple but beautiful portfolio created with Astro",
-    tags: ["portfolio", "Resume cv", "Astro"],
+    website: "https://vervyrvg.github.io/", // replace this with your deployed domain
+    title: "Portafolio",
+    description: "Portafolio creado por IO. Ing. Victor Eduardo Resendiz Villegas",
+    tags: ["Portafolio", "cv", "Astro"],
     ogImage: "/og-image.webp",
     logo: "logo",
-    logoText: "Portfolio",
+    logoText: "Portafolio",
     lang: "en",
     favicon: "/favicon.png",
-    repository: "https://github.com/vito8916/simple-portfolio.git",
-    author: "Victor Alvarado",
-    profile: "https://victoralvarado.dev/",
+    repository: "https://github.com/Vervyrvg/Vervyrvg.github.io",
+    author: "Ing. Victor Eduardo Resendiz Villegas",
+    profile: "https://vervyrvg.github.io/",
 }
 
 export const ME = {
-    name: "VicBox Dot Dev",
-    profession: "Software Engineer | Full Stack Developer",
+    name: "Victor Eduardo Resendiz Villegas",
+    profession: "Especialista, Administración e implementación de Soluciones en Ciberseguridad - SOC Senior",
     profileImage: "pp2.png",
     profileFacts: [
         {
-            value: 10,
-            description: "Years of Experience"
+            value: 8,
+            description: "Años de Experiencia"
         },
         {
-            value: 5,
-            description: "Completed Projects"
+            value: 34,
+            description: "Proyectos culminados"
         },
         {
-            value: 4,
-            description: "Satisfied Clients"
+            value: 43,
+            description: "Clientes"
         }
     ],
     contactInfo: {
-        email: "vicbox.dev@vicbox.dev",
-        linkedin: "https://www.linkedin.com/in/victor-alvaradohn",
+        email: "victorresendizv@outlook.com",
+        linkedin: "https://www.linkedin.com/in/victor-eduardo-resendiz-villegas-910a80290",
         resumeDoc: "resume.pdf",
     },
-    aboutMe: "I am a software engineer with a passion for web development. I have experience in building web " + "applications using modern technologies. I am a self-taught developer who enjoys learning new things and " + "sharing knowledge with others.",
+    aboutMe: "Soy profesional titulado en tecnologías de información y comunicación contando con +8 Años de experiencia en el sector de perimetral, mi compro es automatizar y  optimizar  Durante mi trayectoria en posiciones de liderazgo técnico, he desarrollado una visión transformadora que posiciona la seguridad como un habilitador estratégico de innovación empresarial, donde cada componente de protección genera valor tangible y acelera el crecimiento organizacional sostenible, Contando con un enfoque orientado a resultados y una pasión por la tecnología, estoy listo para enfrentar los desafíos del futuro digital y llevar la seguridad de tu organización al siguiente nivel Mi arquitectura de soluciones combina análisis predictivo avanzado con frameworks de respuesta.",
 }
 
 export const SOCIALS = [
     {
         name: "Twitter",
-        url: "https://twitter.com/vicbox.dev",
+        url: "Https://wa.me/5632078947",
         icon: "twitter-x-fill",
         show: true
     },
@@ -54,13 +54,13 @@ export const SOCIALS = [
     },
     {
         name: "Instagram",
-        url: "https://www.instagram.com/vicbox.dev",
+        url: "victorresendizv@outlook.com",
         icon: "instagram-fill",
         show: true
     },
     {
         name: "Youtube",
-        url: "https://www.youtube.com/vicbox.dev",
+        url: "https://www.linkedin.com/in/victor-eduardo-resendiz-villegas-910a80290",
         icon: "youtube-fill",
         show: true
     },
@@ -72,7 +72,7 @@ export const SOCIALS = [
     },
     {
         name: "GitHub",
-        url: "https://github.com/vicbox.dev",
+        url: "https://github.com/Vervyrvg/Vervyrvg.github.io",
         icon: "github-fill",
         show: true
     }
